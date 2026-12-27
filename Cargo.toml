@@ -1,0 +1,14 @@
+[package]
+name = "rune-addon-manager"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+regex = "1.13.1"
+rune = { git = "https://github.com/anomalyco/rune", rev = "de2b16de8d165955bd387e67d353198e49957bbf", version = "0.0.1", features = ["native-file-dialog"] }
+rune-kit = { git = "https://github.com/anomalyco/rune", rev = "de2b16de8d165955bd387e67d353198e49957bbf", version = "0.0.1" }
+rusqlite = { version = "0.41.1", features = ["bundled"] }
+serde = { version = "1.0.229", features = ["derive"] }
+serde_json = "1.0.154"
+ureq = { version = "3.5.1", features = ["json"] }
+zip = "9.4.1"
