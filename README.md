@@ -82,5 +82,10 @@ cargo test -- --ignored          # 3 more that talk to the real GitHub
 | `src/ui/` | The views: `mod.rs` (shell, sidebar, toolbar, overlays), `pages.rs`, `card.rs`, `parts.rs`. |
 | `src/theme.rs`, `src/icons.rs`, `src/wowicons.rs` | Colours and fonts, the app's own SVG icons, and which WoW game icon an addon gets. |
 
+## License
+
+[MIT](LICENSE). The bundled fonts, [Cinzel](assets/Cinzel-OFL.txt) and [Inter](assets/Inter-OFL.txt), are
+under the SIL Open Font License 1.1.
+
 Not affiliated with or endorsed by Blizzard Entertainment. World of Warcraft is a trademark of
 Blizzard Entertainment, Inc.
