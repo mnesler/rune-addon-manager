@@ -1,8 +1,11 @@
 # WoW Forever Addon Manager, in Rune
 
-The [Electron addon manager](../wow-addon-manager) rewritten as a native Rust app on
-[Rune](https://github.com/anomalyco/rune), a GPU-rendered UI framework with its own renderer, text,
-layout and springs. Same features, one small native binary, no browser engine.
+A Windows app for World of Warcraft: Forever players that finds your installed addons and keeps them
+updated from GitHub.
+
+It is the [Electron addon manager](https://github.com/mnesler/wow-addon-manager) rewritten as a native
+Rust app on [Rune](https://github.com/anomalyco/rune), a GPU-rendered UI framework with its own renderer,
+text, layout and springs. Same features, one small native binary, no browser engine.
 
 ![screenshot](docs/screenshot.png)
 
