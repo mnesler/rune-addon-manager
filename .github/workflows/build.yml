@@ -39,7 +39,8 @@ jobs:
         run: cargo "+$env:RUST_VERSION" build --release --locked
       - name: Package
         run: |
-          Compress-Archive -Path target/release/rune-addon-manager.exe, README.md -DestinationPath rune-addon-manager-windows-x64.zip
+          $files = @("target/release/rune-addon-manager.exe", "README.md") + (Get-ChildItem LICENSE*, assets/*-OFL.txt).FullName
+          Compress-Archive -Path $files -DestinationPath rune-addon-manager-windows-x64.zip
           $hash = (Get-FileHash rune-addon-manager-windows-x64.zip -Algorithm SHA256).Hash.ToLower()
           "$hash  rune-addon-manager-windows-x64.zip" | Out-File SHA256SUMS.txt -Encoding ascii
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
