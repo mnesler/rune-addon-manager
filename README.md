@@ -23,7 +23,12 @@ Everything the Electron version does:
 - **Your existing links carry over.** It reads and writes the same database,
   `%APPDATA%\wow-addon-manager\addons.db`, with the same settings keys.
 
-## Run it
+## Download
+
+Windows builds are on the [Releases page](https://github.com/mnesler/rune-addon-manager/releases). Unzip
+and run `rune-addon-manager.exe`. The build is not code-signed, so Windows may warn you the first time.
+
+## Build from source
 
 ```powershell
 winget install Rustlang.Rustup
@@ -72,6 +77,11 @@ target\debug\rune-addon-manager --tree tree.json --scene demo
 cargo test                       # 20 offline tests: toc, grouping, install, pkgmeta, storage, status
 cargo test -- --ignored          # 3 more that talk to the real GitHub
 ```
+
+## Make a release
+
+Set `version` in `Cargo.toml`, merge, then push a matching tag such as `v0.1.0`. GitHub Actions tests and
+builds it, then creates a **draft** release for you to check and publish.
 
 ## Layout
 
